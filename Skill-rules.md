@@ -16,4 +16,5 @@ Skills have:
  * Target team: (one of "ally", "enemy", "any")
  * Range: (0 - 4); 0 is self, 4 is anyone
  * Pick: (one of: "self", "hurt", "healthy", "random")
+ * Targs: (0 - 8) Number of targets to pick.
 
